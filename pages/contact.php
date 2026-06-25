@@ -1,0 +1,3 @@
+<?php
+// contact.php
+echo '<h1>Contact Page</h1>';
