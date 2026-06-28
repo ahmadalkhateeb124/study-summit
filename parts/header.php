@@ -111,4 +111,4 @@ font-family: 'Poppins', sans-serif !important;
     <link href="<?= $base_url . $pageCss ?>?time=<?= time() ?>" rel="stylesheet">
     <?php endif; ?>
 </head>
-<body class="page-<?= $page ?? 'home' ?>">
+<body class="page-<?= $page ?? 'home' ?> <?= strtolower($lang) === 'ar' ? 'rtl' : 'ltr' ?>">
